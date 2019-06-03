@@ -51,10 +51,8 @@ In the root directory, run this command:
 ```bash
 $ python3 jager.py
 ```
-Or to run the process independent of a terminal:
-```bash
-$ python3 jager.py & disown
-```
+>Please do not disown the process when starting the bot, as this causes the bot to crash when audio commands are used.
+This is an issue with FFmpeg.
 
 Jäger has support for Docker (kind of) if you want to try and run with Docker use this command:
 ```bash
